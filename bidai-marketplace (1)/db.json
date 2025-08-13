@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "title": "Honda City 2013 - 75,000km",
+      "price": 375000,
+      "location": "Bengaluru",
+      "category": "Cars",
+      "year": 2013,
+      "km": 75000,
+      "eco": 82,
+      "image": "https://picsum.photos/seed/car1/600/400",
+      "seller": {
+        "name": "Geolife Agritech India",
+        "rating": 4.8
+      },
+      "description": "Honda City 1.5 SV i-VTEC MT in good condition."
+    },
+    {
+      "id": "p2",
+      "title": "Royal Enfield Meteor 350",
+      "price": 78000,
+      "location": "Bengaluru",
+      "category": "Bikes",
+      "year": 2022,
+      "km": 15000,
+      "eco": 78,
+      "image": "https://picsum.photos/seed/bike1/600/400",
+      "seller": {
+        "name": "Mahesh Babu Motors",
+        "rating": 4.6
+      },
+      "description": "Well-maintained Meteor 350."
+    },
+    {
+      "id": "p3",
+      "title": "LG LED Smart TV 43\\\"",
+      "price": 55000,
+      "location": "Bengaluru",
+      "category": "Electronics",
+      "year": 2022,
+      "km": 0,
+      "eco": 90,
+      "image": "https://picsum.photos/seed/tv1/600/400",
+      "seller": {
+        "name": "HomeElectro",
+        "rating": 4.4
+      },
+      "description": "43 inch 4K HDR Smart LED TV."
+    }
+  ]
+}
